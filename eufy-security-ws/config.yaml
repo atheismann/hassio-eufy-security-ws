@@ -1,8 +1,8 @@
-name: eufy-security-ws
-description: Allows you to control Eufy security devices over websocket by connecting to the Eufy cloud servers and local/remote stations
-version: 3.1.0
-slug: "eufy_security_ws"
-url: https://github.com/bropat/hassio-eufy-security-ws
+name: eufy-security-ws (SoloCam E30 PTZ patch)
+description: Allows you to control Eufy security devices over websocket by connecting to the Eufy cloud servers and local/remote stations. Local patch on top of 3.1.0 adding PTZ/calibrate/preset commands for SoloCam E30 (T8171), missing upstream (bropat/eufy-security-client#721, unmerged).
+version: 3.1.0-solocam-e30-ptz.1
+slug: "eufy_security_ws_solocam_e30_patch"
+url: https://github.com/atheismann/hassio-eufy-security-ws
 init: false
 arch:
   - aarch64
@@ -39,4 +39,3 @@ schema:
   stations:
     - serial_number: str
       ip_address: match(^(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$)
-image: bropat/hassio-eufy-security-ws-{arch}
